@@ -1,0 +1,108 @@
+body {
+          background-image: url(../images/municipality.jpg);
+          background-attachment: end;
+          background-size: cover;
+          margin: 0;
+          font-family: monospace;
+          background-repeat: no-repeat;
+          background-position: 0;
+}         
+.navbar {
+          align-content: space-around;
+          width: 100%;
+          margin: 0;
+          list-style: none;
+          display: flex;
+          justify-content: flex-end;
+          flex-grow: 1;
+          font-size: 1.5rem;
+          opacity: unset;
+}
+.navbar ul li a{
+          display: inline-block;
+          font-size: 16px;
+          padding: 20px;
+          text-decoration: none;
+          color: rgb(16, 11, 11);
+}
+.navbar ul {
+          list-style: none;
+          display: flex;
+          justify-content: space-around;
+          flex-grow: 1;
+          font-size: 1.5rem;
+          flex-direction: row;
+          flex-wrap: nowrap;
+}
+.img {
+          width: 150px;
+          left: auto;
+          border-radius: 50%;
+          object-fit: cover;
+}
+@media (max-width: 1024px) {
+  body {
+    background-position: center;
+    background-size: cover;
+  }
+
+  .navbar {
+    justify-content: center;
+    font-size: 1.2rem;
+  }
+
+  .navbar ul li a {
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  .img {
+    width: 120px;
+  }
+}
+
+/* ----------- Large Phones (max-width: 768px) ----------- */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    background: rgba(7, 140, 192, 0.7);
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navbar ul li a {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .img {
+    width: 100px;
+    margin-bottom: 10px;
+  }
+}
+
+/* ----------- Small Phones (max-width: 480px) ----------- */
+@media (max-width: 480px) {
+  body {
+    background-attachment: scroll;
+    background-size: cover;
+  }
+
+  .navbar {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .navbar ul li a {
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .img {
+    width: 80px;
+  }
+}

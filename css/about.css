@@ -1,0 +1,56 @@
+body {
+          background-image: url(../images/municipality.jpg);
+          background-attachment: scroll;
+          background-size: cover;
+           margin: 0;
+          font-family: monospace;
+
+}         
+
+.navbar {
+          
+          margin: 0px;
+          display: flex;
+          list-style: none;
+          justify-content: space-around;
+          flex-grow: 1;
+          font-size: 1.5rem;  
+          
+}
+.navbar ul li a {
+          display: flex;
+          font-size: 16px;
+          padding: 20px;
+          text-decoration: none;
+          flex-wrap: nowrap;
+          flex-direction: row;
+          gap: 40px;
+          row-gap: 20px;
+          flex-flow: nowrap;
+          justify-items: center;
+          box-sizing: border-box;
+          color: rgb(12, 3, 3);
+}
+.navbar ul {
+          list-style: none;
+          display: flex;
+          justify-content: space-around;
+          flex-grow: 1;
+          font-size: 1.5rem;
+}
+
+.logo {
+          width: 300px;
+          height: 300px;
+          border-radius: 50%;
+          
+}
+h1 {
+          color: rgb(19, 14, 14);
+          margin-top: -200px
+}
+p {
+          color: rgb(227, 222, 232);
+          margin: 0;
+          padding-top: 10;
+}         
